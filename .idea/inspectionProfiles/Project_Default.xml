@@ -1,0 +1,21 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="streamlit" />
+          <option value="requests" />
+          <option value="beautifulsoup4" />
+          <option value="openai" />
+          <option value="tiktoken" />
+          <option value="pandas" />
+          <option value="python-dotenv" />
+          <option value="aiohttp" />
+          <option value="playwright" />
+          <option value="colorlog" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
